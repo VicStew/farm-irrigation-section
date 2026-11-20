@@ -6216,7 +6216,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT-5X3_DRL_TEX"
+		(property "Footprint" "irrigation_farm:LM66200DRLR"
 			(at 284.48 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -9157,7 +9157,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 338.7852 182.88 0)
 			(hide yes)
 			(show_name no)

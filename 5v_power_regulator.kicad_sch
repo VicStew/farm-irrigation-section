@@ -2078,7 +2078,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 38.862 106.68 90)
 			(hide yes)
 			(show_name no)
@@ -2166,7 +2166,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 174.9552 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2589,7 +2589,7 @@
 				)
 			)
 		)
-		(property "Footprint" "SOT5X3-6_DRL_TEX"
+		(property "Footprint" "irrigation_farm:TPS565247DRLR"
 			(at 85.09 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -2691,7 +2691,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 152.0952 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -2863,7 +2863,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_MiniMELF"
+		(property "Footprint" "Diode_SMD:D_SOD-123F"
 			(at 48.895 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -2951,7 +2951,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 171.958 38.1 90)
 			(hide yes)
 			(show_name no)
@@ -3123,7 +3123,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOT5X3-6_DRL_TEX"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 41.6052 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -3211,7 +3211,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 163.5252 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3299,7 +3299,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 70.8152 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -3469,7 +3469,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 56.8452 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -3555,7 +3555,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm"
+		(property "Footprint" "Inductor_SMD:L_Cenker_CKCS3015"
 			(at 182.88 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -3643,7 +3643,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "SOT5X3-6_DRL_TEX"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 168.402 53.34 90)
 			(hide yes)
 			(show_name no)
@@ -3731,7 +3731,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 38.862 90.17 90)
 			(hide yes)
 			(show_name no)

@@ -5838,7 +5838,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "uno-esp:FUSE_F050-2"
+		(property "Footprint" "uno-esp:MF-MSMF050-2-W2"
 			(at 160.02 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -6734,7 +6734,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "uno-esp:FUSE_F050-2"
+		(property "Footprint" "uno-esp:MF-MSMF050-2-W2"
 			(at 97.79 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -7625,7 +7625,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 249.682 212.09 90)
 			(hide yes)
 			(show_name no)
@@ -8775,7 +8775,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "uno-esp:FUSE_F050-2"
+		(property "Footprint" "uno-esp:MF-MSMF050-2-W2"
 			(at 31.75 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -9431,7 +9431,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 258.572 212.09 90)
 			(hide yes)
 			(show_name no)
@@ -9758,7 +9758,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 253.492 242.57 90)
 			(hide yes)
 			(show_name no)
