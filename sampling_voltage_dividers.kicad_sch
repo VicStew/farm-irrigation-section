@@ -10,6 +10,129 @@
 		(rev "A")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -423,7 +546,7 @@
 	)
 	(text_box "Battery Voltage Sampling Divider"
 		(exclude_from_sim no)
-		(at 106.68 36.83 0)
+		(at 107.95 36.83 0)
 		(size 63.5 53.34)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
@@ -480,22 +603,34 @@
 		(uuid "51967b7a-0a27-47e8-a86e-761c462c2c99")
 	)
 	(junction
-		(at 146.05 64.77)
+		(at 147.32 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "83f391fc-5696-4d02-a12c-d5fa280b12f4")
 	)
 	(junction
-		(at 157.48 64.77)
+		(at 143.51 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a5a92a19-61e8-4db2-8ce3-4ff25b55f83f")
+	)
+	(junction
+		(at 158.75 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6088ade-5371-4803-a308-68a193cc7774")
 	)
 	(junction
-		(at 157.48 77.47)
+		(at 158.75 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b3f56ebe-f23a-44eb-9fef-7474a7422161")
+	)
+	(junction
+		(at 74.93 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2cb18af-e6b0-43a1-b04f-2648d824ff83")
 	)
 	(wire
 		(pts
@@ -509,13 +644,23 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 60.96) (xy 157.48 64.77)
+			(xy 158.75 60.96) (xy 158.75 64.77)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "04883fe8-8dac-4b19-817d-2499e23dabf8")
+	)
+	(wire
+		(pts
+			(xy 143.51 64.77) (xy 158.75 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10c02dcc-71e9-4286-932b-56747fe8e736")
 	)
 	(wire
 		(pts
@@ -529,7 +674,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 64.77) (xy 78.74 64.77)
+			(xy 73.66 64.77) (xy 74.93 64.77)
 		)
 		(stroke
 			(width 0)
@@ -539,7 +684,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 77.47) (xy 157.48 80.01)
+			(xy 158.75 77.47) (xy 158.75 80.01)
 		)
 		(stroke
 			(width 0)
@@ -569,7 +714,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 67.31) (xy 146.05 64.77)
+			(xy 147.32 67.31) (xy 147.32 64.77)
 		)
 		(stroke
 			(width 0)
@@ -579,7 +724,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 77.47) (xy 146.05 77.47)
+			(xy 158.75 77.47) (xy 147.32 77.47)
 		)
 		(stroke
 			(width 0)
@@ -589,7 +734,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 64.77) (xy 157.48 67.31)
+			(xy 158.75 64.77) (xy 158.75 67.31)
 		)
 		(stroke
 			(width 0)
@@ -619,7 +764,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 45.72) (xy 157.48 53.34)
+			(xy 158.75 45.72) (xy 158.75 53.34)
 		)
 		(stroke
 			(width 0)
@@ -629,7 +774,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 64.77) (xy 132.08 64.77)
+			(xy 128.27 64.77) (xy 133.35 64.77)
 		)
 		(stroke
 			(width 0)
@@ -639,7 +784,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 74.93) (xy 157.48 77.47)
+			(xy 158.75 74.93) (xy 158.75 77.47)
 		)
 		(stroke
 			(width 0)
@@ -669,7 +814,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 77.47) (xy 146.05 74.93)
+			(xy 147.32 77.47) (xy 147.32 74.93)
 		)
 		(stroke
 			(width 0)
@@ -689,7 +834,7 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 64.77) (xy 157.48 64.77)
+			(xy 140.97 64.77) (xy 143.51 64.77)
 		)
 		(stroke
 			(width 0)
@@ -706,6 +851,16 @@
 			(type default)
 		)
 		(uuid "e22716f9-959b-45da-a6ab-a9f8d6a6c206")
+	)
+	(wire
+		(pts
+			(xy 74.93 64.77) (xy 78.74 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecaae8ca-710d-4f0f-a035-24a50725e7cb")
 	)
 	(global_label "SOLAR_IN"
 		(shape input)
@@ -733,7 +888,7 @@
 	)
 	(global_label "12V_BATTERY"
 		(shape input)
-		(at 157.48 45.72 180)
+		(at 158.75 45.72 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -743,7 +898,7 @@
 		)
 		(uuid "2c2d9b65-f671-4cdb-8fd1-89eed1d94078")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 142.2182 45.72 0)
+			(at 143.4882 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -768,7 +923,7 @@
 	)
 	(hierarchical_label "battery_adc"
 		(shape input)
-		(at 127 64.77 180)
+		(at 128.27 64.77 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -942,9 +1097,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 135.89 64.77 270)
-		(mirror x)
+		(lib_id "Connector:TestPoint")
+		(at 143.51 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -952,9 +1106,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "81d60c78-70ff-43b8-addf-273a97847abb")
-		(property "Reference" "R44"
-			(at 137.1601 62.23 0)
+		(fields_autoplaced yes)
+		(uuid "7aa2d3fd-24b1-4c63-9c4d-c5703cd1dcec")
+		(property "Reference" "TP7"
+			(at 146.05 60.1979 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -964,8 +1119,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 134.6201 62.23 0)
+		(property "Value" "TestPoint"
+			(at 146.05 62.7379 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -975,8 +1130,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 135.89 66.548 90)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 148.59 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -987,7 +1142,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 64.77 0)
+			(at 148.59 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 143.51 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2345ab0d-3563-4bec-93b5-de3928a8c765")
+		)
+		(instances
+			(project "farm-irrigation-section"
+				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/0691943f-3a13-4564-afa1-af7a69034124/866f55cf-1e7b-48f4-a1c5-1c66fc8013a4"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 137.16 64.77 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "81d60c78-70ff-43b8-addf-273a97847abb")
+		(property "Reference" "R44"
+			(at 138.4301 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1k"
+			(at 135.8901 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 137.16 66.548 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -998,7 +1232,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 135.89 64.77 0)
+			(at 137.16 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1025,7 +1259,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 157.48 80.01 0)
+		(at 158.75 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1035,8 +1269,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8fd2da86-fd83-4e79-aae6-3d668d8fdb22")
-		(property "Reference" "#PWR091"
-			(at 157.48 86.36 0)
+		(property "Reference" "#PWR088"
+			(at 158.75 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1047,7 +1281,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 157.48 85.09 0)
+			(at 158.75 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1057,7 +1291,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 157.48 80.01 0)
+			(at 158.75 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1068,7 +1302,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 80.01 0)
+			(at 158.75 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1079,7 +1313,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 157.48 80.01 0)
+			(at 158.75 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1095,7 +1329,7 @@
 		(instances
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/0691943f-3a13-4564-afa1-af7a69034124/866f55cf-1e7b-48f4-a1c5-1c66fc8013a4"
-					(reference "#PWR091")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -1195,7 +1429,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b3f6502d-c186-46e8-922b-1b7fb7bf2aa9")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR087"
 			(at 90.17 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -1255,15 +1489,15 @@
 		(instances
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/0691943f-3a13-4564-afa1-af7a69034124/866f55cf-1e7b-48f4-a1c5-1c66fc8013a4"
-					(reference "#PWR090")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 157.48 57.15 0)
+		(lib_id "Connector:TestPoint")
+		(at 74.93 64.77 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1272,9 +1506,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "bb09c0d5-9154-490a-bb79-21ef63b8fbb9")
-		(property "Reference" "R42"
-			(at 160.02 55.8799 0)
+		(uuid "b727fe04-3ac8-4195-9422-bad438a3329a")
+		(property "Reference" "TP6"
+			(at 77.47 60.1979 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1284,8 +1518,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
-			(at 160.02 58.4199 0)
+		(property "Value" "TestPoint"
+			(at 77.47 62.7379 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1295,8 +1529,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 155.702 57.15 90)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 80.01 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1307,7 +1541,86 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 57.15 0)
+			(at 80.01 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 74.93 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "536625bf-2083-466e-9da4-c2778d1d497a")
+		)
+		(instances
+			(project "farm-irrigation-section"
+				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/0691943f-3a13-4564-afa1-af7a69034124/866f55cf-1e7b-48f4-a1c5-1c66fc8013a4"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 158.75 57.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "bb09c0d5-9154-490a-bb79-21ef63b8fbb9")
+		(property "Reference" "R42"
+			(at 161.29 55.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 161.29 58.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 156.972 57.15 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1318,7 +1631,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 157.48 57.15 0)
+			(at 158.75 57.15 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1345,7 +1658,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 157.48 71.12 0)
+		(at 158.75 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1356,7 +1669,7 @@
 		(fields_autoplaced yes)
 		(uuid "d8f27c25-6eef-4736-881e-d13d6f06ee8d")
 		(property "Reference" "R46"
-			(at 160.02 69.8499 0)
+			(at 161.29 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1367,7 +1680,7 @@
 			)
 		)
 		(property "Value" "33k"
-			(at 160.02 72.3899 0)
+			(at 161.29 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1378,7 +1691,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 155.702 71.12 90)
+			(at 156.972 71.12 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1389,7 +1702,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 71.12 0)
+			(at 158.75 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1400,7 +1713,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 157.48 71.12 0)
+			(at 158.75 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1427,7 +1740,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 146.05 71.12 0)
+		(at 147.32 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1437,7 +1750,7 @@
 		(dnp no)
 		(uuid "d9cd6d91-5120-40c7-aa7d-59ae55188639")
 		(property "Reference" "C28"
-			(at 150.368 70.104 0)
+			(at 151.638 70.104 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1448,7 +1761,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 150.368 72.644 0)
+			(at 151.638 72.644 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1459,7 +1772,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 458.1652 247.65 0)
+			(at 459.4352 247.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1470,7 +1783,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 457.2 243.84 0)
+			(at 458.47 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1481,7 +1794,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 457.2 243.84 0)
+			(at 458.47 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

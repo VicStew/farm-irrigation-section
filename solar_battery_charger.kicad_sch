@@ -4728,7 +4728,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "06fb53d6-84b7-4cd8-a404-fd624cb57abd")
-		(property "Reference" "#PWR075"
+		(property "Reference" "#PWR072"
 			(at 34.29 148.59 0)
 			(hide yes)
 			(show_name no)
@@ -4794,7 +4794,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "#PWR075")
+					(reference "#PWR072")
 					(unit 1)
 				)
 			)
@@ -5308,7 +5308,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2f7502e2-e72a-4c30-bdb8-c0fda4b4aceb")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR067"
 			(at 167.64 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5374,7 +5374,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "#PWR070")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -6058,7 +6058,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6feb889a-9d1b-4bc3-a90e-6f17c98d3b1a")
-		(property "Reference" "J19"
+		(property "Reference" "J16"
 			(at 143.51 40.6399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6080,7 +6080,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 146.05 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6122,7 +6122,7 @@
 		(instances
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "J19")
+					(reference "J16")
 					(unit 1)
 				)
 			)
@@ -6140,7 +6140,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "89fd10cb-0427-44f0-9048-83e71ab769dc")
-		(property "Reference" "J18"
+		(property "Reference" "J15"
 			(at 41.91 29.2099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6162,7 +6162,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 44.45 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -6210,7 +6210,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "J18")
+					(reference "J15")
 					(unit 1)
 				)
 			)
@@ -6228,7 +6228,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d1b4cc3-c853-4cd5-8c4c-8852c8ef43af")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR065"
 			(at 77.47 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -6294,7 +6294,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "#PWR068")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -6405,7 +6405,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9438de20-869b-4e65-821f-e483cf2d245b")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR070"
 			(at 111.76 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -6471,7 +6471,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "#PWR073")
+					(reference "#PWR070")
 					(unit 1)
 				)
 			)
@@ -6577,7 +6577,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "acf92148-c746-42d5-bc30-fdfbc4ce9910")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR063"
 			(at 154.94 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -6643,7 +6643,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "#PWR066")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -6743,7 +6743,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8e927a1-85d6-4292-a45c-de25f57d9992")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR073"
 			(at 88.9 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -6809,7 +6809,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "#PWR076")
+					(reference "#PWR073")
 					(unit 1)
 				)
 			)
@@ -6827,7 +6827,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bb15e86a-d253-408c-9b53-a0f6a8120399")
-		(property "Reference" "#PWR074"
+		(property "Reference" "#PWR071"
 			(at 204.47 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -6893,7 +6893,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "#PWR074")
+					(reference "#PWR071")
 					(unit 1)
 				)
 			)
@@ -7349,7 +7349,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ccc7d03d-a475-42f3-a6f0-76131708cec0")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR064"
 			(at 234.95 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7415,7 +7415,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "#PWR067")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -7521,7 +7521,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d484a6f8-ffac-4b85-b3e4-fb38fcb2332a")
-		(property "Reference" "#PWR071"
+		(property "Reference" "#PWR068"
 			(at 182.88 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -7587,7 +7587,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "#PWR071")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -7693,7 +7693,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e3a1c260-a6f7-4a20-8084-05bfe06b3e0f")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR074"
 			(at 40.64 194.31 0)
 			(hide yes)
 			(show_name no)
@@ -7759,7 +7759,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "#PWR077")
+					(reference "#PWR074")
 					(unit 1)
 				)
 			)
@@ -7777,7 +7777,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e3faa661-02c7-4b85-91b4-a7259163811f")
-		(property "Reference" "#PWR072"
+		(property "Reference" "#PWR069"
 			(at 90.17 143.51 0)
 			(hide yes)
 			(show_name no)
@@ -7843,7 +7843,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "#PWR072")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -8708,7 +8708,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff4e35dd-50fb-44e4-8e52-c70acc7a3187")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR066"
 			(at 41.91 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -8774,7 +8774,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/d81a1402-ca4b-497a-aa57-7127bc9b237d"
-					(reference "#PWR069")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
