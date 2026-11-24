@@ -2863,7 +2863,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-123F"
+		(property "Footprint" "Diode_SMD:D_MiniMELF"
 			(at 48.895 106.68 0)
 			(hide yes)
 			(show_name no)
