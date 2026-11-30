@@ -2361,6 +2361,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 33.02 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6eed391e-c4f0-40a1-8adc-b82ec5795ab3")
 		)
@@ -2449,6 +2460,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 173.99 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f8ec043a-f220-43fc-8dab-33a72dc09c80")
 		)
@@ -2482,7 +2504,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1d748f12-291c-4eaf-bb2f-abc0827607b7")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR084"
 			(at 170.18 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -2548,7 +2570,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/a4305c1e-488b-4798-87d2-4bd3554f4a53"
-					(reference "#PWR078")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -2566,7 +2588,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4e2dfadf-1cbc-465a-894c-e19a92def4da")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR089"
 			(at 151.13 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -2632,7 +2654,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/a4305c1e-488b-4798-87d2-4bd3554f4a53"
-					(reference "#PWR083")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -2735,7 +2757,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a9dc6e0-d5f6-46a8-9d85-0cf04bcf6bb9")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR088"
 			(at 33.02 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2801,7 +2823,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/a4305c1e-488b-4798-87d2-4bd3554f4a53"
-					(reference "#PWR082")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -2974,6 +2996,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 151.13 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d6a0675e-6b25-4eb0-bc41-faec76d2d67a")
 		)
@@ -3007,7 +3040,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "84bf0c02-1e25-46c0-aaf0-a5d8e8877447")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR085"
 			(at 40.64 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -3073,7 +3106,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/a4305c1e-488b-4798-87d2-4bd3554f4a53"
-					(reference "#PWR079")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -3234,6 +3267,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 170.18 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2a109ae5-00b5-4092-b1df-2c021e6d6e87")
 		)
@@ -3267,7 +3311,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "926d60e1-eecc-44c5-a4bf-05f7c0e6df89")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR087"
 			(at 102.87 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -3333,7 +3377,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/a4305c1e-488b-4798-87d2-4bd3554f4a53"
-					(reference "#PWR081")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -3396,6 +3440,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 40.64 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 40.64 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3494,6 +3549,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 162.56 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ac5fc10e-81d8-401e-99a7-b75bc1a95209")
 		)
@@ -3572,6 +3638,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 69.85 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 69.85 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3780,7 +3857,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5cda74e-cb3a-4d6d-bb13-c4e21340470c")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR090"
 			(at 57.15 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -3840,7 +3917,7 @@
 		(instances
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/a4305c1e-488b-4798-87d2-4bd3554f4a53"
-					(reference "#PWR084")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -3903,6 +3980,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 55.88 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 55.88 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -3989,6 +4077,17 @@
 			)
 		)
 		(property "Description" "Inductor"
+			(at 182.88 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "inductor/SMD"
 			(at 182.88 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -4087,6 +4186,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 170.18 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3124f88f-5f0d-4fe9-8f60-a7799c76922b")
 		)
@@ -4175,6 +4285,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 33.02 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "aaf67496-d5fd-4d73-b6e4-61132d9bc681")
 		)
@@ -4208,7 +4329,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d908fd88-4744-457c-a2da-e86c0959e2fc")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR086"
 			(at 170.18 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -4274,7 +4395,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/a4305c1e-488b-4798-87d2-4bd3554f4a53"
-					(reference "#PWR080")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)

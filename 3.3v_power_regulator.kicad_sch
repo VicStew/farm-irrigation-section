@@ -1489,7 +1489,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "28303599-4584-4d5c-bc10-168f077b3202")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR094"
 			(at 85.09 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1555,7 +1555,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/bf841e4e-9720-46b9-802e-738e340e802e"
-					(reference "#PWR088")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -1573,7 +1573,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3302e948-a522-45e7-b95b-8c330a75f954")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR096"
 			(at 132.08 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -1639,7 +1639,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/bf841e4e-9720-46b9-802e-738e340e802e"
-					(reference "#PWR090")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -1712,6 +1712,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 114.3 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6a3035be-d435-4f89-8873-bc6b67ab665b")
 		)
@@ -1745,7 +1756,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52b73581-327d-4410-8c29-a1b4ae15a30d")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR093"
 			(at 114.3 76.0057 0)
 			(hide yes)
 			(show_name no)
@@ -1811,7 +1822,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/bf841e4e-9720-46b9-802e-738e340e802e"
-					(reference "#PWR087")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -1829,7 +1840,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6684f9c3-e3c9-4ee2-a074-8095376e1ecf")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR092"
 			(at 132.08 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -1895,7 +1906,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/bf841e4e-9720-46b9-802e-738e340e802e"
-					(reference "#PWR086")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -1913,7 +1924,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a962c6ac-435f-42b3-8c2d-15a7378426a0")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR095"
 			(at 101.6 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -1979,7 +1990,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/bf841e4e-9720-46b9-802e-738e340e802e"
-					(reference "#PWR089")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -2042,6 +2053,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 85.09 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 85.09 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2151,6 +2173,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 132.08 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fb991b30-a8f8-4981-8a57-0449d055b730")
 		)
@@ -2239,6 +2272,17 @@
 				)
 			)
 		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 132.08 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "21f4f32f-1987-468d-8ab6-08084ccced3f")
 		)
@@ -2272,7 +2316,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec7cb726-07e4-4268-9808-6711e047251a")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR091"
 			(at 80.01 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -2338,7 +2382,7 @@
 			)
 			(project "farm-irrigation-section"
 				(path "/de6d8518-e85f-4f7d-a2f4-b12079fe4d50/bf841e4e-9720-46b9-802e-738e340e802e"
-					(reference "#PWR085")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)

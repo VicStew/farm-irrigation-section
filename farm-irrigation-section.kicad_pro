@@ -702,7 +702,7 @@
         "uuid": "de6d8518-e85f-4f7d-a2f4-b12079fe4d50"
       }
     ],
-    "used_designators": "#PWR1-97,#PWR106-131,BT1-3,C1-28,D1-18,D32,F1-4,H1-4,J1-21,K1-2,L1-2,Q1-8,R1-47,R58-59,SW1-3,TH1,TP1-8,U1-6",
+    "used_designators": "#PWR1-98,#PWR106-131,BT1-3,C1-28,D1-18,D32,F1-4,H1-4,J1-21,K1-2,L1-2,Q1-8,R1-47,R58-59,SW1-3,TH1,TP1-8,U1-6",
     "variants": []
   },
   "sheets": [
